@@ -25,4 +25,4 @@ Current Goals
 
 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: [www.linkedin.com/in/atish-salunkhe-60719a389]
